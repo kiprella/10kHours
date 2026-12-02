@@ -44,8 +44,7 @@
 - Color-coded progress indicators
 
 ###  **Flexible Data Storage**
-- **Local Storage** - Works offline, data stays on your device
-- **MongoDB Integration** - Optional cloud sync (when configured)
+- **Local Storage** - Data is saved as JSON files in `tenkhours/src/data/`, nothing leaves your machine
 - Automatic data persistence and backup
 
 ## 🚀 Getting Started
@@ -54,7 +53,6 @@
 
 - Node.js 18.0 or later
 - npm or yarn package manager
-- MongoDB Atlas account (optional, for cloud sync)
 
 ### Installation
 
@@ -69,13 +67,7 @@ cd 10kHours
 npm install
 ```
 
-3. **Environment Setup (Optional):**
-Create a `.env.local` file in the root directory:
-```env
-MONGO_DB=mongodb+srv://username:password@cluster.mongodb.net/tenkhours
-```
-
-4. **Start the development server:**
+3. **Start the development server:**
 ```bash
 npm run dev
 ```
